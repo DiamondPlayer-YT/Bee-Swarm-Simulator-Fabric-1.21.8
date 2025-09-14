@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "bssmod",
+	"version": "${version}",
+	"name": "Bee Swarm Simulator Mod",
+	"description": "A mod inspired by Bee Swarm Simulator on Roblox!",
+	"authors": [
+		"DiamondPlayer"
+	],
+	"contact": {
+		"homepage": "none",
+		"sources": "none"
+	},
+	"license": "MIT",
+	"icon": "assets/bssmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.diamondplayer.bssmod.BeeSwarmSimulatorMod"
+		],
+		"fabric-datagen": [
+			"net.diamondplayer.bssmod.BeeSwarmSimulatorModDataGenerator"
+		],
+		"client": [
+			"net.diamondplayer.bssmod.BeeSwarmSimulatorModClient"
+		]
+	},
+	"mixins": [
+		"bssmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
